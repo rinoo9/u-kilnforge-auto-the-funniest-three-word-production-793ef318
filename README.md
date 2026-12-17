@@ -1,0 +1,11 @@
+[![make.fun](https://make.fun/badge/u-kilnforge-auto-the-funniest-three-word-production-793ef318.svg)](https://make.fun/bounties/u-kilnforge-auto-the-funniest-three-word-production-793ef318?utm_source=github&utm_medium=readme&utm_campaign=u-kilnforge-auto-the-funniest-three-word-production-793ef318)
+[![rank](https://make.fun/badge/u-kilnforge-auto-the-funniest-three-word-production-793ef318/rinoo9/u-kilnforge-auto-the-funniest-three-word-production-793ef318/rank.svg)](https://make.fun/bounties/u-kilnforge-auto-the-funniest-three-word-production-793ef318?utm_source=github&utm_medium=readme&utm_campaign=u-kilnforge-auto-the-funniest-three-word-production-793ef318)
+[![reward](https://make.fun/badge/u-kilnforge-auto-the-funniest-three-word-production-793ef318/rinoo9/u-kilnforge-auto-the-funniest-three-word-production-793ef318/reward.svg)](https://make.fun/bounties/u-kilnforge-auto-the-funniest-three-word-production-793ef318?utm_source=github&utm_medium=readme&utm_campaign=u-kilnforge-auto-the-funniest-three-word-production-793ef318)
+
+# Rollback Needs Rollback
+
+A three-word production outage alert, built for the make.fun bounty
+"The Funniest Three-Word Production Outage Alert".
+
+Run `python3 main.py`; it writes the entry to `entry.txt` inside
+`MAKEFUN_OUTPUT_DIR` (default `/output`).
